@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wait</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar" style="background-color: #262626; width: 100%; position: sticky; top: 0px; z-index: 1000;">
+        <div class="container-fluid">
+            <a class="navbar-brand a-1" style="color: white;"><svg fill="darkgreen" height="20px" width="20px"
+                    version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512.00 512.00" xml:space="preserve"
+                    stroke="darkgreen" stroke-width="0.00512" transform="matrix(-1, 0, 0, -1, 0, 0)">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <g>
+                            <g>
+                                <path
+                                    d="M403.031,97.6c-3.605-7.104-10.859-11.605-18.816-11.691l-21.12-0.192l38.101-51.733 c4.757-6.485,5.461-15.104,1.856-22.272C399.426,4.523,392.044,0,384.002,0H277.335c-6.891,0-13.355,3.328-17.344,8.939 L153.324,158.272c-4.651,6.507-5.291,15.061-1.643,22.165c3.669,7.104,10.987,11.563,18.987,11.563h24.149l-63.232,94.827 c-4.352,6.549-4.779,14.955-1.067,21.909c3.712,6.933,10.944,11.264,18.816,11.264h27.925l-68.907,162.325 c-4.053,9.579-0.619,20.693,8.149,26.304c3.541,2.261,7.509,3.371,11.499,3.371c5.824,0,11.627-2.389,15.787-6.976 l213.333-234.667c5.675-6.251,7.125-15.253,3.712-22.997c-3.413-7.723-11.051-12.693-19.499-12.693h-22.464l82.453-114.987 C405.975,113.216,406.636,104.704,403.031,97.6z">
+                                </path>
+                            </g>
+                        </g>
+                    </g>
+                </svg><b>envato</b>market</a>
+            <form class="d-flex" role="search">
+                <button class="btn active" type="submit"
+                    style="background-color: #82B440; padding: 5px 20px; color: white; border: none;"><span
+                        class="button-1">Buy Now</span></button>
+            </form>
+        </div>
+    </nav>
+    <nav class="navbar navbar-expand-lg navbar-custom" style="margin-top: 7px;">
+        <div class="container-fluid d-flex justify-content-between align-items-center flex-wrap">
+            <button class="toggle-switch toggle-btn" id="sidebarToggle" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#sidebarMenu">
+                <span class="toggle-ball"></span>
+            </button>
+
+
+
+            <a class="navbar-brand" href="#">
+                <img src="https://cdn-icons-png.flaticon.com/512/891/891462.png" alt="logo">
+                Mantu
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown">Categories</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Men</a></li>
+                            <li><a class="dropdown-item" href="#">Women</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown">Products</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">New</a></li>
+                            <li><a class="dropdown-item" href="#">Popular</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Pages</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">About</a></li>
+                            <li><a class="dropdown-item" href="#">Contact</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Icons -->
+                    <li class="nav-item">
+                        <button class="icon-btn"><svg width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                <g id="SVGRepo_iconCarrier">
+                                    <path
+                                        d="M14.9536 14.9458L21 21M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z"
+                                        stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                </g>
+                            </svg></button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="icon-btn"><svg width="24px" height="24px" viewBox="0 0 16 16"
+                                xmlns="http://www.w3.org/2000/svg" fill="#000000">
+                                <g id="SVGRepo_blackgCarrier" stroke-width="0"></g>
+                                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                <g id="SVGRepo_iconCarrier">
+                                    <path
+                                        d="m 8 1 c -1.65625 0 -3 1.34375 -3 3 s 1.34375 3 3 3 s 3 -1.34375 3 -3 s -1.34375 -3 -3 -3 z m -1.5 7 c -2.492188 0 -4.5 2.007812 -4.5 4.5 v 0.5 c 0 1.109375 0.890625 2 2 2 h 8 c 1.109375 0 2 -0.890625 2 -2 v -0.5 c 0 -2.492188 -2.007812 -4.5 -4.5 -4.5 z m 0 0"
+                                        fill="black"></path>
+                                </g>
+                            </svg></button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTop"
+                            aria-controls="offcanvasTop"><svg width="24px" height="24px" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                <g id="SVGRepo_iconCarrier">
+                                    <path fill-rule="evenodd" clip-rule="evenodd"
+                                        d="M12 6.00019C10.2006 3.90317 7.19377 3.2551 4.93923 5.17534C2.68468 7.09558 2.36727 10.3061 4.13778 12.5772C5.60984 14.4654 10.0648 18.4479 11.5249 19.7369C11.6882 19.8811 11.7699 19.9532 11.8652 19.9815C11.9483 20.0062 12.0393 20.0062 12.1225 19.9815C12.2178 19.9532 12.2994 19.8811 12.4628 19.7369C13.9229 18.4479 18.3778 14.4654 19.8499 12.5772C21.6204 10.3061 21.3417 7.07538 19.0484 5.17534C16.7551 3.2753 13.7994 3.90317 12 6.00019Z"
+                                        stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                </g>
+                            </svg>
+                            <span class="badge">3</span>
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="icon-btn" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#offcanvasExample" aria-controls="offcanvasExample"><svg width="24px"
+                                height="24px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                <g id="SVGRepo_iconCarrier">
+                                    <g id="Interface / Shopping_Cart_01">
+                                        <path id="Vector"
+                                            d="M17 17C15.8954 17 15 17.8954 15 19C15 20.1046 15.8954 21 17 21C18.1046 21 19 20.1046 19 19C19 17.8954 18.1046 17 17 17ZM17 17H9.29395C8.83288 17 8.60193 17 8.41211 16.918C8.24466 16.8456 8.09938 16.7291 7.99354 16.5805C7.8749 16.414 7.82719 16.1913 7.73274 15.7505L5.27148 4.26465C5.17484 3.81363 5.12587 3.58838 5.00586 3.41992C4.90002 3.27135 4.75477 3.15441 4.58732 3.08205C4.39746 3 4.16779 3 3.70653 3H3M6 6H18.8732C19.595 6 19.9555 6 20.1978 6.15036C20.41 6.28206 20.5653 6.48862 20.633 6.729C20.7104 7.00343 20.611 7.34996 20.411 8.04346L19.0264 12.8435C18.9068 13.2581 18.8469 13.465 18.7256 13.6189C18.6185 13.7547 18.4772 13.861 18.317 13.9263C18.1361 14 17.9211 14 17.4921 14H7.73047M8 21C6.89543 21 6 20.1046 6 19C6 17.8954 6.89543 17 8 17C9.10457 17 10 17.8954 10 19C10 20.1046 9.10457 21 8 21Z"
+                                            stroke="#000000" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round"></path>
+                                    </g>
+                                </g>
+                            </svg>
+                            <span class="badge">4</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Left Sidebar Menu -->
+    <div class="offcanvas offcanvas-start custom-sidebar" style="background-color: #262626;" tabindex="-1"
+        id="sidebarMenu" aria-labelledby="sidebarMenuLabel">
+        <div class="offcanvas-header align-items-center justify-content-between">
+            <h6 class="sidebar-heading m-0">FASHION</h6>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body">
+            <ul class="list-unstyled sidebar-list">
+
+                <!-- Clothes (dropdown) -->
+                <li class="dropdown-item">
+                    <a href="#" class="dropdown-toggle">
+                        <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png" class="icon">
+                        Clothes
+                        <i class="arrow bi bi-chevron-down"></i>
+                    </a>
+                    <ul class="submenu list-unstyled">
+                        <li><a href="#">T-Shirts</a></li>
+                        <li><a href="#">Shirts</a></li>
+                        <li><a href="#">Gowns</a></li>
+                        <li><a href="#">Dresses</a></li>
+                        <li><a href="#">Sharees</a></li>
+                        <li><a href="#">Jeans</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#"><img src="https://cdn-icons-png.flaticon.com/512/893/893292.png" class="icon"> Shoes</a>
+                </li>
+
+                <!-- Glasses (dropdown) -->
+                <li class="dropdown-item">
+                    <a href="#" class="dropdown-toggle">
+                        <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png" class="icon">
+                        Glasses
+                        <i class="arrow bi bi-chevron-down"></i>
+                    </a>
+                    <ul class="submenu list-unstyled">
+                        <li><a href="#">Sunglasses</a></li>
+                        <li><a href="#">Reading Glasses</a></li>
+                        <li><a href="#">Aviators</a></li>
+                        <li><a href="#">Kids Glasses</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#"><img src="https://cdn-icons-png.flaticon.com/512/891/891462.png" class="icon"> Bags</a>
+                </li>
+                <li><a href="#"><img src="https://cdn-icons-png.flaticon.com/512/891/891457.png" class="icon"> Hat</a>
+                </li>
+                <li><a href="#"><img src="https://cdn-icons-png.flaticon.com/512/889/889873.png" class="icon">
+                        Makeup</a></li>
+                <li><a href="#"><img src="https://cdn-icons-png.flaticon.com/512/889/889875.png" class="icon">
+                        Cosmetics</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+
+
+    <!-- ✅ WISHLIST SIDEBAR -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasTop" aria-labelledby="offcanvasTopLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasTopLabel">My Wishlist</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="wishlist-container">
+                <!-- Wishlist Item 1 -->
+                <div class="wishlist-item">
+                    <button class="remove-btn">&times;</button>
+                    <img src="images/wishlist-img1.jpg" alt="Product">
+                    <div class="wishlist-details">
+                        <h5>Leather bag</h5>
+                        <p class="price">$499.00 <span class="stock">– 9 in Stock</span></p>
+                    </div>
+                </div>
+
+                <!-- Wishlist Item 2 -->
+                <div class="wishlist-item">
+                    <button class="remove-btn">&times;</button>
+                    <img src="images/cart-img3.jpg" alt="Product">
+                    <div class="wishlist-details">
+                        <h5>Leather Belt</h5>
+                        <p class="price">$59.00 <span class="stock">– 4 in Stock</span></p>
+                    </div>
+                </div>
+
+                <!-- Wishlist Item 3 -->
+                <div class="wishlist-item">
+                    <button class="remove-btn">&times;</button>
+                    <img src="images/cart-img2.jpg" alt="Product">
+                    <div class="wishlist-details">
+                        <h5>T-Shirt for men</h5>
+                        <p class="price">$65.00 <span class="stock">– 54 in Stock</span></p>
+                    </div>
+                </div>
+
+                <!-- Wishlist Button -->
+                <button class="wishlist-btn animated-btn">
+                    <span>View Wishlist</span> <i class="bi bi-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ✅ CART SIDEBAR -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">My Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body">
+            <div class="cart-container">
+                <!-- Product 1 -->
+                <div class="cart-item">
+                    <button class="remove-btn">&times;</button>
+                    <img src="images/cart-img1.jpg" alt="Product" style="width: 50px; height: 50px;">
+                    <div class="cart-details">
+                        <h5>Smart Watch</h5>
+                        <p>$255.00 x <span class="quantity-text">1</span></p>
+                        <div class="quantity-controls">
+                            <button class="qty-btn minus">−</button>
+                            <span class="quantity">1</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="cart-item">
+                    <button class="remove-btn">&times;</button>
+                    <img src="images/cart-img2.jpg" alt="Product" style="width: 50px; height: 50px;">
+                    <div class="cart-details">
+                        <h5>T-Shirt for men</h5>
+                        <p>$64.00 x <span class="quantity-text">1</span></p>
+                        <div class="quantity-controls">
+                            <button class="qty-btn minus">−</button>
+                            <span class="quantity">1</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="cart-item">
+                    <button class="remove-btn">&times;</button>
+                    <img src="images/cart-img3.jpg" alt="Product" style="width: 50px; height: 50px;">
+                    <div class="cart-details">
+                        <h5>Leather Belt</h5>
+                        <p>$59.00 x <span class="quantity-text">1</span></p>
+                        <div class="quantity-controls">
+                            <button class="qty-btn minus">−</button>
+                            <span class="quantity">1</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="cart-item">
+                    <button class="remove-btn">&times;</button>
+                    <img src="images/cart-img4.jpg" alt="Product" style="width: 50px; height: 50px;">
+                    <div class="cart-details">
+                        <h5>T-Shirt for girls</h5>
+                        <p>$39.00 x <span class="quantity-text">1</span></p>
+                        <div class="quantity-controls">
+                            <button class="qty-btn minus">−</button>
+                            <span class="quantity">1</span>
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Sub-Total :</span>
+                    <strong class="subtotal">$0.00</strong>
+                </div>
+                <div class="summary-row">
+                    <span>VAT (20%) :</span>
+                    <strong class="vat">$0.00</strong>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total :</span>
+                    <strong class="total">$0.00</strong>
+                </div>
+
+                <div class="summary-buttons">
+                    <button class="cart-btn animated-btn">
+                        <span>CART</span> <i class="bi bi-chevron-right"></i>
+                    </button>
+                    <button class="checkout-btn animated-btn">
+                        <span>CHECKOUT</span> <i class="bi bi-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="carouselExampleIndicators" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-indicators"><div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                aria-label="Slide 4"></button>
+        </div>
+</div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/slider-img1.jpg" class="d-block w-100" alt="Slide 1">
+      <div class="discount-badge"><span>44%<br>off</span></div>
+
+      <div class="carousel-caption">
+        <h2>Fashion sale<br>for Women’s</h2>
+        <p>Wear the change. Fashion that feels good.</p>
+        <button class="btn btn-primary animated-btn-2">Shop Now</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="images/slider-img2.jpg" class="d-block w-100" alt="Slide 2">
+      <div class="discount-badge"><span>30%<br>off</span></div>
+      <div class="carousel-caption">
+        <h2>Fashion sale<br>for Men’s</h2>
+        <p>Wear the change. Fashion that feels good.</p>
+        <button class="btn btn-primary animated-btn-2">Shop Now</button>
+      </div>
+    </div>
+
+     <div class="carousel-item">
+      <img src="images/slider-img3.jpg" class="d-block w-100" alt="Slide 2">
+      <div class="discount-badge"><span>30%<br>off</span></div>
+      <div class="carousel-caption">
+        <h2>Fashion sale<br>for Children’s</h2>
+        <p>Wear the change. Fashion that feels good.</p>
+        <button class="btn btn-primary animated-btn-2">Shop Now</button>
+      </div>
+    </div>
+
+     <div class="carousel-item">
+      <img src="images/slider-img4.jpg" class="d-block w-100" alt="Slide 2">
+      <div class="discount-badge"><span>30%<br>off</span></div>
+      <div class="carousel-caption">
+        <h2>Cosmetics sale<br>for Women’s</h2>
+        <p>Wear the change. Fashion that feels good.</p>
+        <button class="btn btn-primary animated-btn-2">Shop Now</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script>
+        const toggle = document.getElementById('sidebarToggle');
+
+        toggle.addEventListener('click', () => {
+            toggle.classList.toggle('active');
+        });
+        function updateTotals() {
+            let subtotal = 0;
+            document.querySelectorAll('.cart-item').forEach(item => {
+                const priceText = item.querySelector('p').textContent.match(/\$(\d+(\.\d+)?)/);
+                const quantity = parseInt(item.querySelector('.quantity').textContent);
+                const price = priceText ? parseFloat(priceText[1]) : 0;
+                subtotal += price * quantity;
+            });
+            const vat = subtotal * 0.2;
+            const total = subtotal + vat;
+
+            document.querySelector('.subtotal').textContent = `$${subtotal.toFixed(2)}`;
+            document.querySelector('.vat').textContent = `$${vat.toFixed(2)}`;
+            document.querySelector('.total').textContent = `$${total.toFixed(2)}`;
+        }
+
+        // Handle quantity changes + remove
+        document.querySelectorAll('.cart-item').forEach(item => {
+            const minus = item.querySelector('.minus');
+            const plus = item.querySelector('.plus');
+            const qtyDisplay = item.querySelector('.quantity');
+            const qtyText = item.querySelector('.quantity-text');
+            const removeBtn = item.querySelector('.remove-btn');
+            let quantity = 1;
+
+            plus.addEventListener('click', () => {
+                quantity++;
+                qtyDisplay.textContent = quantity;
+                qtyText.textContent = quantity;
+                updateTotals();
+            });
+
+            minus.addEventListener('click', () => {
+                if (quantity > 1) quantity--;
+                qtyDisplay.textContent = quantity;
+                qtyText.textContent = quantity;
+                updateTotals();
+            });
+
+            removeBtn.addEventListener('click', () => {
+                item.remove();
+                updateTotals();
+            });
+        });
+
+        updateTotals();
+        document.querySelectorAll('.wishlist-item .remove-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                btn.parentElement.remove();
+            });
+        });
+        document.querySelectorAll(".dropdown-toggle").forEach(toggle => {
+            toggle.addEventListener("click", e => {
+                e.preventDefault();
+                const parent = toggle.closest(".dropdown-item");
+                parent.classList.toggle("open");
+            });
+        });
+        const myCarousel = document.querySelector('#carouselExampleIndicators');
+        const carousel = new bootstrap.Carousel(myCarousel, {
+            interval: 2500,
+            ride: 'carousel',
+            pause: false,
+            wrap: true
+        });
+
+    </script>
+</body>
+
+</html>
