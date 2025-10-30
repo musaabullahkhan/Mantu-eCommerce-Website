@@ -53,7 +53,7 @@ document.querySelectorAll('.wishlist-item .remove-btn').forEach(btn => {
         btn.parentElement.remove();
     });
 });
-document.querySelectorAll(".dropdown-toggle").forEach(toggle => {
+document.querySelectorAll(".sidebar-toggle").forEach(toggle => {
     toggle.addEventListener("click", e => {
         e.preventDefault();
         const parent = toggle.closest(".dropdown-item");
